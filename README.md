@@ -24,6 +24,22 @@ The JAI-EXT project is licensed with the [Apache License 2.0](http://www.apache.
 
 Current release is [**1.0.11**](http://demo.geo-solutions.it/share/github/jai-ext/releases/1.0.X/1.0.11/). More informations about the releases can be found [here](https://github.com/geosolutions-it/jai-ext/wiki/Releases).
 
+## Maven repository
+Releases are published on the OSGeo Maven repository, snapshots on its snapshot repository:
+
+```xml
+<repository>
+  <id>osgeo</id>
+  <url>https://repo.osgeo.org/repository/release/</url>
+</repository>
+<repository>
+  <id>osgeo-snapshot</id>
+  <url>https://repo.osgeo.org/repository/snapshot/</url>
+  <releases><enabled>false</enabled></releases>
+  <snapshots><enabled>true</enabled></snapshots>
+</repository>
+```
+
 # Getting Started
 Here the user can find a guide for executing a JAI-EXT operation and a brief description of the most important parameters to use:
 * [Fifteen minutes guide](https://github.com/geosolutions-it/jai-ext/wiki/Fifteen-minutes-Guide)
