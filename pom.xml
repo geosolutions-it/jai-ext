@@ -49,15 +49,32 @@
   <!-- ======================================================== -->
   
   <profiles>
+   <!-- Optional GeoSolutions repository, enable with -Pgeosolutions -->
+   <profile>
+    <id>geosolutions</id>
+     <repositories>
+      <repository>
+       <id>geosolutions</id>
+       <name>GeoSolutions libraries repository</name>
+       <url>https://maven.geo-solutions.it/</url>
+      </repository>
+     </repositories>
+   </profile>
    <profile>
    <id>deployosgeo</id>
      <distributionManagement>
       <repository>
        <uniqueVersion>false</uniqueVersion>
-       <id>osgeo</id>
-       <name>OSGeo Geotools - Maven 2 repo</name>
-       <url>dav:http://download.osgeo.org/webdav/geotools/</url>
+       <id>nexus</id>
+       <name>OSGeo Release Repository</name>
+       <url>https://repo.osgeo.org/repository/jai-ext-releases/</url>
       </repository>
+      <snapshotRepository>
+       <uniqueVersion>false</uniqueVersion>
+       <id>nexus</id>
+       <name>OSGeo Snapshot Repository</name>
+       <url>https://repo.osgeo.org/repository/jai-ext-snapshots/</url>
+      </snapshotRepository>
      </distributionManagement>
    </profile>
    <profile>
@@ -369,17 +386,9 @@
   <!-- ======================================================== -->
   <repositories>
     <repository>
-      <id>geosolutions</id>
-      <name>GeoSolutions libraries repository</name>
-      <url>https://maven.geo-solutions.it/</url>
-    </repository>
-    <repository>
       <id>osgeo</id>
       <name>OSGeo Nexus Release Repository</name>
       <url>https://repo.osgeo.org/repository/release/</url>
-      <!-- contains release (including third-party-dependences)                            -->
-      <!-- ucar (https://artifacts.unidata.ucar.edu/content/repositories/unidata-releases) -->
-      <!-- geosolutions (http://maven.geo-solutions.it/)                                   -->
       <snapshots><enabled>false</enabled></snapshots>
       <releases><enabled>true</enabled></releases>
     </repository>
